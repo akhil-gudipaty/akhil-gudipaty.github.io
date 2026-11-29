@@ -388,13 +388,6 @@
     transition: scale 0.24s var(--ease-spring), color 0.22s var(--ease-spring);
   }
 
-  .ext-arrow {
-    display: inline-block;
-    font-size: 0.82em;
-    opacity: 0.75;
-    transition: translate 0.24s var(--ease-spring), opacity 0.2s ease;
-  }
-
   @media (prefers-reduced-motion: no-preference) {
     .icon-link:hover {
       translate: 0 -2px;
@@ -402,11 +395,6 @@
 
     .icon-link:hover .link-icon {
       scale: 1.12;
-    }
-
-    a:hover .ext-arrow {
-      translate: 3px -3px;
-      opacity: 1;
     }
   }
 

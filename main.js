@@ -108,3 +108,14 @@ if (navLinks.length > 0 && trackedSections.length > 0) {
     trackedSections.forEach((section) => sectionObserver.observe(section));
   }
 }
+
+/* 3. Cursor-tracking spotlight coordinates passed via CSS custom properties */
+if (window.matchMedia("(hover: hover)").matches) {
+  document.querySelectorAll(".entry").forEach((entry) => {
+    entry.addEventListener("pointermove", (event) => {
+      const rect = entry.getBoundingClientRect();
+      entry.style.setProperty("--mx", `${event.clientX - rect.left}px`);
+      entry.style.setProperty("--my", `${event.clientY - rect.top}px`);
+    });
+  });
+}
